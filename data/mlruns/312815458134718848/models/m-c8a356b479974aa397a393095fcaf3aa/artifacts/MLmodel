@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/User/Documents/GitHub/kobeShotSelection/data/mlruns/312815458134718848/models/m-c8a356b479974aa397a393095fcaf3aa/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-c8a356b479974aa397a393095fcaf3aa
+model_size_bytes: 2407024
+model_uuid: m-c8a356b479974aa397a393095fcaf3aa
+prompts: null
+run_id: ccd3661aa5ed41aba5c9db72280b02b1
+utc_time_created: '2025-11-25 11:08:12.632640'

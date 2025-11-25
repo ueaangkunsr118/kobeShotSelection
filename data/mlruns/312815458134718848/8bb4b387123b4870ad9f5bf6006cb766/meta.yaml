@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/User/Documents/GitHub/kobeShotSelection/data/mlruns/312815458134718848/8bb4b387123b4870ad9f5bf6006cb766/artifacts
+end_time: 1764068653984
+entry_point_name: ''
+experiment_id: '312815458134718848'
+lifecycle_stage: active
+run_id: 8bb4b387123b4870ad9f5bf6006cb766
+run_name: Baseline_LinearRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764068646951
+status: 3
+tags: []
+user_id: User

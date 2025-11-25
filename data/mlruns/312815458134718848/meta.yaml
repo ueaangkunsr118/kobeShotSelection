@@ -1,0 +1,6 @@
+artifact_location: file:///c:/Users/User/Documents/GitHub/kobeShotSelection/data/mlruns/312815458134718848
+creation_time: 1764068643152
+experiment_id: '312815458134718848'
+last_update_time: 1764068643152
+lifecycle_stage: active
+name: Kobe_Shot_Distance_SVR

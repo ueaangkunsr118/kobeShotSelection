@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/User/Documents/GitHub/kobeShotSelection/data/mlruns/312815458134718848/models/m-040f9c6e3a8649f48e34f37afc9f6d19/artifacts
+creation_timestamp: 1764068647131
+experiment_id: '312815458134718848'
+last_updated_timestamp: 1764068653959
+model_id: m-040f9c6e3a8649f48e34f37afc9f6d19
+model_type: null
+name: model
+source_run_id: 8bb4b387123b4870ad9f5bf6006cb766
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/User/Documents/GitHub/kobeShotSelection/data/mlruns/312815458134718848/d73fdd811ebd441b9cf844e2f8460207/artifacts
+end_time: 1764076298032
+entry_point_name: ''
+experiment_id: '312815458134718848'
+lifecycle_stage: active
+run_id: d73fdd811ebd441b9cf844e2f8460207
+run_name: RandomForest_Comparison
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764076295064
+status: 3
+tags: []
+user_id: User

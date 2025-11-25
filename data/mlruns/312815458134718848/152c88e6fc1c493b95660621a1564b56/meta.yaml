@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/User/Documents/GitHub/kobeShotSelection/data/mlruns/312815458134718848/152c88e6fc1c493b95660621a1564b56/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '312815458134718848'
+lifecycle_stage: active
+run_id: 152c88e6fc1c493b95660621a1564b56
+run_name: SVR_linear_default
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764075591671
+status: 1
+tags: []
+user_id: User
